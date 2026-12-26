@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-01 09:22-0500\n"
-"PO-Revision-Date: 2026-06-29 14:19+0000\n"
-"Last-Translator: Sheriff_U3 <sheriff_u3@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2026-12-27 10:40+0000\n"
+"Last-Translator: Placek Plackowski <plackizzupa@noreply.codeberg.org>\n"
 "Language-Team: Polish <https://translate.codeberg.org/projects/toolranks/"
 "toolranks/pl/>\n"
 "Language: pl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: init.lua:17
 msgid "axe"
@@ -25,7 +25,7 @@ msgstr "młotek"
 
 #: init.lua:19
 msgid "hoe"
-msgstr ""
+msgstr "motyka"
 
 #: init.lua:20 init.lua:21
 msgid "pickaxe"
@@ -37,7 +37,7 @@ msgstr "Nożyce"
 
 #: init.lua:23
 msgid "shovel"
-msgstr ""
+msgstr "Łopata"
 
 #: init.lua:24
 msgid "spear"
@@ -49,7 +49,7 @@ msgstr "Miecz"
 
 #: init.lua:26
 msgid "trident"
-msgstr ""
+msgstr "trójząb"
 
 #: init.lua:27
 msgid "mace"
